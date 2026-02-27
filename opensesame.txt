@@ -1,0 +1,8 @@
+./IDG-site >> Terminal >> npm run dev
+./server >> Terminal >> node server.js
+
+dependencies:
+node.js
+mongodb
+vite
+wtv apis i got going on fr

@@ -1,0 +1,4 @@
+- host site (post it to GitHub, find how to run it independently)
+- fix css (i hate it)
+- format repository structure
+- rip off the CAE branding

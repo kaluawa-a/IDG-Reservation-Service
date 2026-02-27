@@ -1,0 +1,204 @@
+/* Pin the image to the top-left of the viewport */
+.corner_logo {
+  position: absolute; /* stays put on scroll */
+  top: 8px;
+  left: 20px;
+  width: 75px;
+  height: auto;
+  transition: transform 0.75s ease; /* VERY IMPORTANT */
+}
+
+.corner_logo:hover {
+  transform: rotate(360deg); /* DO NOT DELETE */
+}
+
+.cae_logo {
+  position: absolute; /* stays put on scroll */
+  top: 30px;
+  left: 120px;
+  width: 75px;
+  height: auto;
+}
+
+.Login {
+  position: absolute; /* stays put on scroll */
+  top: 30px;
+  right: 30px;
+}
+
+.Login button {
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.top_section {
+  background-color: white;
+  height: 15vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  height: 100%;
+  text-align: center;
+}
+
+.bottom_section {
+  background-color: white;
+  height: 85vh;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.table_section {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Button for Approve/Deny */
+button {
+  background-color: #6ca8d2;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #6ca8d2;
+}
+
+/* Table styling for Edit mode */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+th,
+td {
+  padding: 4px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #f0f0f0;
+  font-weight: 600;
+}
+
+.inLineSort {
+  background-color: #f0f0f0;
+  border-style: none;
+}
+.inLineSort:hover {
+  background-color: #f0f0f0;
+}
+.back_admin {
+  position: absolute; /* stays put on scroll */
+  top: 30px;
+  right: 150px;
+}
+.back_admin button {
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 16px;
+}
+.view_all {
+  display: flex;
+}
+.view_all button {
+  padding: 10px 20px;
+  font-weight: bold;
+}
+
+.two_guest button {
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: #6ca8d2;
+  color: rgb(0, 0, 0);
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.thanks_section h3 {
+  margin: 1rem 0;
+  font-weight: 500;
+  color: #555;
+}
+
+/* Button container */
+.two_guest {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.two_guest button:hover {
+  background-color: #005fa3;
+}
+#lang-selector {
+  position: absolute;
+  top: 30px;
+  left: 220px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+#lang-selector:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  border-color: #6ca8d2;
+}

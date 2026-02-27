@@ -1,0 +1,130 @@
+#RequestList, #ItemList{
+  width: 1000px;
+  max-height: 179px;
+  overflow-y:auto;
+  border-style: solid;
+  border-radius: 5px;
+}
+#RequestList{
+  max-height: 310px;
+}
+#RequestListPlus{
+  max-height: 600px;
+  overflow-y: auto;
+  border-style: solid;
+  border-radius: 5px;
+}
+#ItemList {
+  display: grid;
+  min-height: calc(10 * 40px); 
+  overflow-y: auto;
+}
+#RequestList td,#ItemList td, #RequestListPlus td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+#RequestList tr:hover, #ItemList tr:hover, #RequestListPlus tr:hover{
+  background-color: #f5f5f5;
+}
+
+#RequestList th, #ItemList th, #RequestListPlus th{
+  position: sticky;
+  border: 1px solid #ccc;
+  padding: 8px;
+  z-index: 1;
+  top: 0;
+}
+#RequestList table{
+  width: 100%;
+}
+
+input{
+  width: 600px;
+  height: 40px;
+  border-radius: 100px;
+  border-color: black;
+  padding-left:15px;
+  font-size: 18px;
+}
+
+#Sort select{
+  width: 400px;
+  height: 30px;
+  border-radius: 100px;
+  border-color: black;
+  padding-left:5px;
+  font-size: 15px;
+}
+
+#Sort label{
+  padding-right: 5px;
+}
+
+
+.inventory_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.inventory_header h3 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+}
+
+.inventory_header button {
+  position: absolute;
+  right: 3%;
+  margin: 0;
+  padding: 10px 20px;
+  font-weight: bold;
+}
+.req_his {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.req_his h3 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+}
+
+.req_his button {
+  position: absolute;
+  right: 3%;
+  top: -20px;
+  margin: 0;
+  padding: 10px 20px;
+  font-weight: bold;
+}
+
+.available {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.unavailable {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+
+.approved {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.not-approved {
+  background-color: #f8d7da;
+  color: #721c24;
+}

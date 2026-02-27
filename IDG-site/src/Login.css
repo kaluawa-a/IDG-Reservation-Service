@@ -1,0 +1,118 @@
+
+/* Creation of the box */
+.LoginContainer {
+   display: flex;
+   flex-direction: column;
+   margin: auto;
+   margin-top: 100px;
+   padding-bottom: 30px;
+   background-color: #ffffff;
+   width: 600px;
+   border-radius: 15px;
+   border: 2px solid #2a2a2a
+    
+}
+
+/* Placement of the title */
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+/* Aesthetic of the title */
+.text{
+    font-size: 48px;
+    font-weight: 700;
+    color: #2a2a2a;
+}
+
+/* Underline the title */
+.underline{
+    width: 200px;
+    height: 6px;
+    background: #2a2a2a;
+    border-radius: 9px;
+}
+
+/* Aesthetic of both inputs */
+.inputs{
+    margin-top: 55px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Aesthetic of the individual inputs */
+.input{
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: 480px;
+    height: 80px;
+    background: #f0f0f0;
+    border-radius: 8px;
+    border: 2px solid #000000
+}
+
+/* Adding a margin next to both email & user logo */
+.input img{
+    margin: 0px 20px;
+}
+
+/* Aesthetic of the text that is inputed */
+.input input{
+    height: 50px;
+    width: 400px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #797979;
+    font-size: 22px;
+}
+
+/* Submit container in case more buttons need to be added */
+.SubmitContainer{
+    display: flex;
+    gap: 30px;
+    margin: 60px auto;
+}
+
+button{
+    background: rgb(253, 253, 253);
+    border: 2px solid #797979;
+    color: rgb(0, 0, 0)       
+}
+
+.Failed{
+    color: hsl(0, 74%, 40%); /* Red text */
+    background-color: #FFD2D2; /* Light red background */
+    border: 1px solid #000000; /* Red border */
+    border-radius: 5px;
+    padding: 10px 15px;
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    white-space: pre-line;
+}
+
+.SubmitContainer button {
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.cae_logo_login {
+    position: absolute; /* stays put on scroll */
+    top: 20px;
+    right: 20px;
+    width: 100px;
+    height: auto;
+}
